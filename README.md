@@ -229,3 +229,4 @@ Validates:
 ## 8. License
 
 MIT License. Designed and developed for edge computing and autonomous video analytics.
+
