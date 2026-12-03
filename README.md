@@ -5,7 +5,6 @@
 [![PyTorch 2.5](https://img.shields.io/badge/PyTorch-2.5-ee4c2c.svg)](https://pytorch.org/)
 [![ONNX Opset 17](https://img.shields.io/badge/ONNX-Opset%2017-005ced.svg)](https://onnx.ai/)
 [![NVIDIA TensorRT](https://img.shields.io/badge/NVIDIA-TensorRT%20FP16-76b900.svg)](https://developer.nvidia.com/tensorrt)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 An end-to-end, production-grade Spatio-Temporal Video Anomaly Detection engine engineered for high-throughput edge deployment (60+ FPS on edge NVIDIA GPUs). The system utilizes an unsupervised ConvLSTM Autoencoder trained solely on normal video sequences to reconstruct incoming video frames. When anomalous events occur (such as cyclists on pedestrian walkways, sudden falls, or erratic trajectory deviations), reconstruction divergence triggers a dynamic pixel-level heatmap and real-time Heads-Up Display (HUD) alarm.
 
@@ -89,7 +88,7 @@ Evaluated on 1,332 test frames with 595 anomalous ground-truth frames:
 
 | Metric | Result | Description |
 | :--- | :--- | :--- |
-| **GPU Target** | NVIDIA GeForce RTX 4050 Laptop GPU | Edge / Embedded GPU benchmark |
+| **GPU Target** | Any CUDA / TensorRT-compatible GPU | Edge, embedded, & desktop GPU support |
 | **Parameters** | 1,845,889 | Compact spatio-temporal model |
 | **Inference Latency** | **12.01 ms** | TensorRT / CUDA execution |
 | **Throughput** | **83.3 FPS** | Exceeds 60 FPS real-time streaming target |
@@ -223,10 +222,4 @@ Validates:
 4. SSIM & combined loss function
 5. Synthetic video generation & sliding window dataset loading
 6. Thread-safe CircularFrameBuffer and real-time HUD rendering
-
----
-
-## 8. License
-
-MIT License. Designed and developed for edge computing and autonomous video analytics.
 
